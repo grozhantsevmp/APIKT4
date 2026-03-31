@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Геолокация и Хранилища</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Геолокация и Хранилища</h1>
+    <p class="subtitle">
+      Определяйте координаты, добавляйте комментарии и сохраняйте данные в LocalStorage и IndexedDB.
+    </p>
+
+    <section class="card">
+      <h2>1) Определение местоположения</h2>
+      <button id="locateBtn" type="button">Определить местоположение</button>
+      <p id="locationOutput" class="location-output">
+        Координаты ещё не определены.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2) LocalStorage</h2>
+      <form id="commentForm" class="form-row">
+        <label for="commentInput">Комментарий:</label>
+        <input
+          id="commentInput"
+          name="comment"
+          type="text"
+          placeholder="Введите комментарий"
+          required
+        />
+        <button id="saveLocalBtn" type="submit">Сохранить в LocalStorage</button>
+      </form>
+      <h3>Список из LocalStorage</h3>
+      <ul id="localList" class="list"></ul>
+    </section>
+
+    <section class="card">
+      <h2>3) IndexedDB</h2>
+      <button id="saveIndexedBtn" type="button">Сохранить в IndexedDB</button>
+      <h3>Список из IndexedDB</h3>
+      <ul id="indexedList" class="list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
